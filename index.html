@@ -8,49 +8,131 @@
 </head>
 <body>
 
-<header>
-    <h1>Software Development Life Cycle (SDLC)</h1>
-    <p>Understanding Models from a Professional Perspective</p>
+<!-- NAVBAR -->
+<nav class="navbar">
+    <h2 class="logo">SDLC</h2>
+    <ul>
+        <li><a href="#waterfall">Waterfall</a></li>
+        <li><a href="#agile">Agile</a></li>
+        <li><a href="#spiral">Spiral</a></li>
+    </ul>
+</nav>
+
+<!-- HERO -->
+<header class="hero">
+    <h1>Software Development Life Cycle</h1>
+    <p>Learn SDLC models like a professional developer</p>
 </header>
 
+<!-- MAIN -->
 <div class="container">
 
-    <div class="model">
+    <!-- Waterfall -->
+    <section id="waterfall" class="model">
         <h2>Waterfall Model</h2>
-        <div class="steps">
-            <div class="step">Requirements</div>
-            <div class="step">Design</div>
-            <div class="step">Implementation</div>
-            <div class="step">Testing</div>
-            <div class="step">Deployment</div>
-        </div>
-    </div>
+        <p class="desc">
+            A linear and structured model where each phase must be completed before moving forward.
+            Best for projects with fixed requirements.
+        </p>
 
-    <div class="model">
+        <div class="steps">
+            <span>Requirements</span>
+            <span>Design</span>
+            <span>Implementation</span>
+            <span>Testing</span>
+            <span>Deployment</span>
+        </div>
+
+        <div class="grid">
+            <div class="card pros">
+                <h3>Advantages</h3>
+                <ul>
+                    <li>Simple and easy</li>
+                    <li>Clear documentation</li>
+                </ul>
+            </div>
+
+            <div class="card cons">
+                <h3>Disadvantages</h3>
+                <ul>
+                    <li>Not flexible</li>
+                    <li>Late testing</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Agile -->
+    <section id="agile" class="model">
         <h2>Agile Model</h2>
-        <div class="steps">
-            <div class="step">Planning</div>
-            <div class="step">Development</div>
-            <div class="step">Testing</div>
-            <div class="step">Review</div>
-            <div class="step">Release</div>
-        </div>
-    </div>
+        <p class="desc">
+            Iterative and flexible approach focused on collaboration, feedback, and continuous delivery.
+        </p>
 
-    <div class="model">
-        <h2>Spiral Model</h2>
         <div class="steps">
-            <div class="step">Planning</div>
-            <div class="step">Risk Analysis</div>
-            <div class="step">Engineering</div>
-            <div class="step">Evaluation</div>
+            <span>Planning</span>
+            <span>Development</span>
+            <span>Testing</span>
+            <span>Review</span>
+            <span>Release</span>
         </div>
-    </div>
+
+        <div class="grid">
+            <div class="card pros">
+                <h3>Advantages</h3>
+                <ul>
+                    <li>Highly flexible</li>
+                    <li>Fast delivery</li>
+                </ul>
+            </div>
+
+            <div class="card cons">
+                <h3>Disadvantages</h3>
+                <ul>
+                    <li>Needs experience</li>
+                    <li>Less documentation</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Spiral -->
+    <section id="spiral" class="model">
+        <h2>Spiral Model</h2>
+        <p class="desc">
+            A risk-driven model combining iteration with systematic development.
+        </p>
+
+        <div class="steps">
+            <span>Planning</span>
+            <span>Risk Analysis</span>
+            <span>Engineering</span>
+            <span>Evaluation</span>
+        </div>
+
+        <div class="grid">
+            <div class="card pros">
+                <h3>Advantages</h3>
+                <ul>
+                    <li>Strong risk control</li>
+                    <li>Good for large systems</li>
+                </ul>
+            </div>
+
+            <div class="card cons">
+                <h3>Disadvantages</h3>
+                <ul>
+                    <li>Complex</li>
+                    <li>Expensive</li>
+                </ul>
+            </div>
+        </div>
+    </section>
 
 </div>
 
 <footer>
-    <p>© SDLC Teaching Module</p>
+    <p>© SDLC Teaching Module | Modern Frontend Design</p>
 </footer>
 
 </body>
